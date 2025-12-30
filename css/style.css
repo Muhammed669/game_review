@@ -1,0 +1,133 @@
+/* Hero */
+.hero{
+  height:100%;
+  width: 100%;
+  background:
+   linear-gradient(to right, rgba(0,0,0,.85), rgba(0,0,0,.2)),
+   url("../images/back2.jpg");
+   background-position: center;
+   background-size: cover;
+   opacity: .4;
+}
+
+/* content */
+.content{
+  background-color: #111827;
+  border-radius: 5px;
+  padding-block: 10px;
+  margin-block: 10px;
+}
+.content ul li a{
+  color: #0DCAF0;
+}
+.content ul li a:hover{
+color: rgb(9, 121, 147);
+}
+/* Game Cards */
+.game-back{
+    height: fit-content;
+     background:
+   linear-gradient(to right, rgba(0, 0, 0, 0.919), rgba(0, 0, 0, 0.459));
+}
+.game-card1{
+    margin-top:50px;
+  background: #111827;
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  opacity: .6;
+  transition: .4s;
+}
+
+.card-body{
+height: 220px;
+}
+.game-card1 p{
+color: #10b9c2;
+}
+
+.game-card img{
+  height: 200px;
+  object-fit: cover;
+}
+
+.game-card1:hover{
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(99,102,241,.4);
+opacity: 1;
+cursor: pointer;
+}
+
+/* second */
+
+
+.left-btn{
+position: relative;
+left: 920px ;
+}
+
+.game-hero {
+  min-height: 100vh;
+  background: url("../images/back2.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+}
+
+.game-card {
+  position: relative;
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  height: fit-content;
+  width:80%;
+  max-width: 1000px;
+  background: rgba(2, 44, 46, 0.492);
+  /* backdrop-filter: blur(10px); */
+  border-radius: 20px;
+}
+
+.game-card img {
+  width: 300px;
+  height: 300px;
+  border-radius: 15px;
+  margin-block: auto;
+}
+
+.game-info h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #0DCAF0;
+  margin-top: 150px;
+  margin-bottom: 20px;
+}
+
+.tags span {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #00ff9d;
+  font-size: 14px;
+}
+.game-info h2{
+  color: #098288;
+position: relative;
+right: 380px;
+}
+
+.game-info p {
+  margin: 20px 0;
+  line-height: 1.6;
+  color: #10b9c2;
+}
